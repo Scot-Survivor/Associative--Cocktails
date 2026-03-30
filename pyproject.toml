@@ -106,7 +106,7 @@ dependencies = [
     "pyautogui==0.9.54",
     "pycparser==3.0",
     "pygetwindow==0.0.9",
-    "pygments==2.19.2",
+    "pygments==2.20.0",
     "pymsgbox==2.0.1",
     "pynose==1.5.5",
     "pyotp==2.9.0",
